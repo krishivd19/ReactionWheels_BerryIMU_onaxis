@@ -1,0 +1,3 @@
+../Core/Src/madgwick.c:22:7:norm3	16	static
+../Core/Src/madgwick.c:47:6:seed	80	static
+../Core/Src/madgwick.c:130:6:madgwick	192	static

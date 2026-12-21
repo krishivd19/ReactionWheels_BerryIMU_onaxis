@@ -1,0 +1,7 @@
+../Core/Src/berry.c:16:13:read_reg	32	static
+../Core/Src/berry.c:27:13:write_reg	32	static
+../Core/Src/berry.c:52:17:probe	32	static
+../Core/Src/berry.c:73:13:config	24	static
+../Core/Src/berry.c:92:6:berry_init	16	static
+../Core/Src/berry.c:179:16:word	16	static
+../Core/Src/berry.c:194:6:berry_read	64	static

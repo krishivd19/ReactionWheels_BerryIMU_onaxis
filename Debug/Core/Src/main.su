@@ -1,0 +1,15 @@
+../Core/Inc/control.h:188:13:quatError	64	static
+../Core/Inc/control.h:311:12:controlToPWM	40	static
+../Core/Src/main.c:66:6:HAL_UART_ErrorCallback	16	static
+../Core/Src/main.c:83:6:HAL_UART_RxCpltCallback	24	static
+../Core/Src/main.c:129:13:fault	16	static
+../Core/Src/main.c:150:5:main	112	static
+../Core/Src/main.c:663:6:SystemClock_Config	88	static
+../Core/Src/main.c:747:13:MX_I2C1_Init	8	static
+../Core/Src/main.c:819:13:MX_LPUART1_UART_Init	8	static
+../Core/Src/main.c:903:13:MX_TIM3_Init	48	static
+../Core/Src/main.c:1011:13:MX_GPIO_Init	48	static
+../Core/Src/main.c:1062:13:setAllNeutral	16	static
+../Core/Src/main.c:1077:13:resetIntegrals	16	static
+../Core/Src/main.c:1093:6:serialPrintf	176	static
+../Core/Src/main.c:1129:6:Error_Handler	8	static,ignoring_inline_asm
